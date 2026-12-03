@@ -8,6 +8,8 @@ import { FormikDemo } from "./components/FomikDemo/Fomikdemo"
 import { DebounceDemo } from "./components/SyntheticEvents/DebounceDemo"
 import { SyntheticDemo1 } from "./components/SyntheticEvents/SyntheticDemo1"
 import { ShoppingIndex } from "./dummyShop/shopping-index"
+import { Parent } from "./dummyShop/dataTransferDemo"
+import { FakestoreIndex } from "./fakestore/fakestore-index"
 
 const App = () => {
   return (
